@@ -1,0 +1,8 @@
+Smart-Parking-and-Vehicle-Management-System/
+├── parking.h        (Member 1)
+├── settings.c       (Member 1)
+├── entry.c          (Member 2)
+├── exit_billing.c   (Member 3)
+├── main.c           (Member 4)
+├── parking_log.txt  (Auto-generated at runtime)
+└── README.md
